@@ -18,7 +18,7 @@
     "pgxai andromeda",
     "drug interaction reference"
   ],
-  "icon": "./assets/logo.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://github.com/PGxAI-Inc/pgxai-mcp-andromeda-plugin-prod",
   "supportUrl": "https://pgx.ai/support-help",
   "privacyPolicyUrl": "https://pgx.ai/andromeda/privacy",
