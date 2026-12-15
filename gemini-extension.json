@@ -1,0 +1,11 @@
+{
+  "name": "pgxai-andromeda",
+  "version": "1.1.0",
+  "description": "PGxAI Andromeda is an educational reference tool for exploring published drug-drug interactions, gene-drug associations, and drug-disease interactions.",
+  "mcpServers": {
+    "pgxai-andromeda": {
+      "type": "http",
+      "url": "https://app.pgx.ai/mcp/text"
+    }
+  }
+}

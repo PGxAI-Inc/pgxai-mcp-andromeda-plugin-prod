@@ -1,6 +1,6 @@
 {
   "mcpServers": {
-    "pgxai-andromeda": {
+    "andromeda": {
       "serverUrl": "https://app.pgx.ai/mcp/text"
     }
   }

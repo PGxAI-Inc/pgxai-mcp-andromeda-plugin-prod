@@ -41,6 +41,7 @@ The server is `https://app.pgx.ai/mcp/text` (streamable HTTP, no account or sign
 | Cursor | `.cursor-plugin/plugin.json`, `mcp.json` | Add the plugin from this repository (see the Cursor plugin documentation). |
 | xAI Grok | `.grok-plugin/plugin.json`, `.mcp.json` | Install from the xAI plugin marketplace once listed, or add this repository. |
 | Antigravity | `.antigravity-plugin/plugin.json`, `plugin.json`, `mcp_config.json` | `agy plugin install https://github.com/PGxAI-Inc/pgxai-mcp-andromeda-plugin-prod` |
+| Gemini CLI | `gemini-extension.json` | `gemini extensions install https://github.com/PGxAI-Inc/pgxai-mcp-andromeda-plugin-prod` |
 | Any MCP client | - | Add the URL above as a remote (streamable HTTP) server. |
 
 ## Network and data
