@@ -1,5 +1,7 @@
 # PGxAI Andromeda
 
+[![PGxAI Andromeda in the Claude plugin directory](https://img.shields.io/badge/Claude-131d2e?logo=claude&logoColor=d97757)](https://claude.ai/plugins/id/c4615d29-02e0-4f90-af97-57896f1b9a9d%40anthropic-plugin-directory)
+[![PGxAI Andromeda in the Gemini CLI extension gallery](https://img.shields.io/badge/Gemini%20CLI-131d2e?logo=googlegemini&logoColor=8e75b2)](https://geminicli.com/extensions/?name=PGxAI-Incpgxai-mcp-andromeda-plugin-prod)
 [![PGxAI Andromeda MCP connector - tool definition quality and endpoint health on Glama](https://glama.ai/mcp/connectors/ai.pgx.app/pgx-ai-andromeda/badges/score.svg)](https://glama.ai/mcp/connectors/ai.pgx.app/pgx-ai-andromeda)
 
 Drug interaction reference. PGxAI Andromeda is an educational reference tool for exploring published drug-drug interactions, gene-drug associations, and drug-disease interactions.
